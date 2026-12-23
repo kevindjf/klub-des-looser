@@ -1,0 +1,5 @@
+{
+  "name": "klub-des-looser",
+  "owner": { "name": "kevindjf" },
+  "plugins": [{ "name": "klub-des-looser", "source": "./" }]
+}
